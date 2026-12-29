@@ -1,0 +1,2882 @@
+[
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE01",
+    "address": "Musterweg 1",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue01.example.invalid",
+    "person": "Alex MusterNUE1",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue01.example.invalid/standort",
+    "person_source": "https://nue01.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue01.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE02",
+    "address": "Musterweg 2",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue02.example.invalid",
+    "person": "Kim MusterNUE2",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue02.example.invalid/standort",
+    "person_source": "https://nue02.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://nue02.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE03",
+    "address": "Musterweg 3",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue03.example.invalid",
+    "person": "Sam MusterNUE3",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue03.example.invalid/standort",
+    "person_source": "https://nue03.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue03.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE04",
+    "address": "Musterweg 4",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue04.example.invalid",
+    "person": "Robin MusterNUE4",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue04.example.invalid/standort",
+    "person_source": "https://nue04.example.invalid/team",
+    "size": "166",
+    "basis": "Location (synthetic)",
+    "source": "https://nue04.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue04.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE05",
+    "address": "Musterweg 5",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue05.example.invalid",
+    "person": "Luca MusterNUE5",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue05.example.invalid/standort",
+    "person_source": "https://nue05.example.invalid/team",
+    "size": "203",
+    "basis": "Location (synthetic)",
+    "source": "https://nue05.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue05.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE06",
+    "address": "Musterweg 6",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue06.example.invalid",
+    "person": "Mika MusterNUE6",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue06.example.invalid/standort",
+    "person_source": "https://nue06.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://nue06.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE07",
+    "address": "Musterweg 7",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue07.example.invalid",
+    "person": "Noa MusterNUE7",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue07.example.invalid/standort",
+    "person_source": "https://nue07.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue07.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE08",
+    "address": "Musterweg 8",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue08.example.invalid",
+    "person": "Alex MusterNUE8",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue08.example.invalid/standort",
+    "person_source": "https://nue08.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue08.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE09",
+    "address": "Musterweg 9",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue09.example.invalid",
+    "person": "Kim MusterNUE9",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue09.example.invalid/standort",
+    "person_source": "https://nue09.example.invalid/team",
+    "size": "351",
+    "basis": "Location (synthetic)",
+    "source": "https://nue09.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue09.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE10",
+    "address": "Musterweg 10",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue10.example.invalid",
+    "person": "Sam MusterNUE10",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue10.example.invalid/standort",
+    "person_source": "https://nue10.example.invalid/team",
+    "size": "388",
+    "basis": "Location (synthetic)",
+    "source": "https://nue10.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://nue10.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE11",
+    "address": "Musterweg 11",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue11.example.invalid",
+    "person": "Robin MusterNUE11",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue11.example.invalid/standort",
+    "person_source": "https://nue11.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue11.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE12",
+    "address": "Musterweg 12",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue12.example.invalid",
+    "person": "Luca MusterNUE12",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue12.example.invalid/standort",
+    "person_source": "https://nue12.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue12.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE13",
+    "address": "Musterweg 13",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue13.example.invalid",
+    "person": "Mika MusterNUE13",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue13.example.invalid/standort",
+    "person_source": "https://nue13.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue13.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE14",
+    "address": "Musterweg 14",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue14.example.invalid",
+    "person": "Noa MusterNUE14",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue14.example.invalid/standort",
+    "person_source": "https://nue14.example.invalid/team",
+    "size": "176",
+    "basis": "Location (synthetic)",
+    "source": "https://nue14.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://nue14.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE15",
+    "address": "Musterweg 15",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue15.example.invalid",
+    "person": "Alex MusterNUE15",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue15.example.invalid/standort",
+    "person_source": "https://nue15.example.invalid/team",
+    "size": "213",
+    "basis": "Location (synthetic)",
+    "source": "https://nue15.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue15.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE16",
+    "address": "Musterweg 16",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue16.example.invalid",
+    "person": "Kim MusterNUE16",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue16.example.invalid/standort",
+    "person_source": "https://nue16.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue16.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE17",
+    "address": "Musterweg 17",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue17.example.invalid",
+    "person": "Sam MusterNUE17",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue17.example.invalid/standort",
+    "person_source": "https://nue17.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue17.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE18",
+    "address": "Musterweg 18",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue18.example.invalid",
+    "person": "Robin MusterNUE18",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue18.example.invalid/standort",
+    "person_source": "https://nue18.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://nue18.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE19",
+    "address": "Musterweg 19",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue19.example.invalid",
+    "person": "Luca MusterNUE19",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue19.example.invalid/standort",
+    "person_source": "https://nue19.example.invalid/team",
+    "size": "361",
+    "basis": "Location (synthetic)",
+    "source": "https://nue19.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue19.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE20",
+    "address": "Musterweg 20",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue20.example.invalid",
+    "person": "Mika MusterNUE20",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue20.example.invalid/standort",
+    "person_source": "https://nue20.example.invalid/team",
+    "size": "398",
+    "basis": "Location (synthetic)",
+    "source": "https://nue20.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue20.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE21",
+    "address": "Musterweg 21",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue21.example.invalid",
+    "person": "Noa MusterNUE21",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue21.example.invalid/standort",
+    "person_source": "https://nue21.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue21.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE22",
+    "address": "Musterweg 22",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue22.example.invalid",
+    "person": "Alex MusterNUE22",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue22.example.invalid/standort",
+    "person_source": "https://nue22.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://nue22.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE23",
+    "address": "Musterweg 23",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue23.example.invalid",
+    "person": "Kim MusterNUE23",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue23.example.invalid/standort",
+    "person_source": "https://nue23.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue23.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE24",
+    "address": "Musterweg 24",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue24.example.invalid",
+    "person": "Sam MusterNUE24",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue24.example.invalid/standort",
+    "person_source": "https://nue24.example.invalid/team",
+    "size": "186",
+    "basis": "Location (synthetic)",
+    "source": "https://nue24.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue24.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE25",
+    "address": "Musterweg 25",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue25.example.invalid",
+    "person": "Robin MusterNUE25",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue25.example.invalid/standort",
+    "person_source": "https://nue25.example.invalid/team",
+    "size": "223",
+    "basis": "Location (synthetic)",
+    "source": "https://nue25.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue25.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE26",
+    "address": "Musterweg 26",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue26.example.invalid",
+    "person": "Luca MusterNUE26",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue26.example.invalid/standort",
+    "person_source": "https://nue26.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://nue26.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE27",
+    "address": "Musterweg 27",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue27.example.invalid",
+    "person": "Mika MusterNUE27",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue27.example.invalid/standort",
+    "person_source": "https://nue27.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue27.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE28",
+    "address": "Musterweg 28",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue28.example.invalid",
+    "person": "Noa MusterNUE28",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue28.example.invalid/standort",
+    "person_source": "https://nue28.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue28.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE29",
+    "address": "Musterweg 29",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue29.example.invalid",
+    "person": "Alex MusterNUE29",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue29.example.invalid/standort",
+    "person_source": "https://nue29.example.invalid/team",
+    "size": "371",
+    "basis": "Location (synthetic)",
+    "source": "https://nue29.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue29.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE30",
+    "address": "Musterweg 30",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue30.example.invalid",
+    "person": "Kim MusterNUE30",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue30.example.invalid/standort",
+    "person_source": "https://nue30.example.invalid/team",
+    "size": "408",
+    "basis": "Location (synthetic)",
+    "source": "https://nue30.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://nue30.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE31",
+    "address": "Musterweg 31",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue31.example.invalid",
+    "person": "Sam MusterNUE31",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue31.example.invalid/standort",
+    "person_source": "https://nue31.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue31.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE32",
+    "address": "Musterweg 32",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue32.example.invalid",
+    "person": "Robin MusterNUE32",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue32.example.invalid/standort",
+    "person_source": "https://nue32.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue32.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE33",
+    "address": "Musterweg 33",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue33.example.invalid",
+    "person": "Luca MusterNUE33",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue33.example.invalid/standort",
+    "person_source": "https://nue33.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue33.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE34",
+    "address": "Musterweg 34",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue34.example.invalid",
+    "person": "Mika MusterNUE34",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue34.example.invalid/standort",
+    "person_source": "https://nue34.example.invalid/team",
+    "size": "196",
+    "basis": "Location (synthetic)",
+    "source": "https://nue34.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://nue34.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE35",
+    "address": "Musterweg 35",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue35.example.invalid",
+    "person": "Noa MusterNUE35",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue35.example.invalid/standort",
+    "person_source": "https://nue35.example.invalid/team",
+    "size": "233",
+    "basis": "Location (synthetic)",
+    "source": "https://nue35.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue35.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE36",
+    "address": "Musterweg 36",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue36.example.invalid",
+    "person": "Alex MusterNUE36",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue36.example.invalid/standort",
+    "person_source": "https://nue36.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue36.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE37",
+    "address": "Musterweg 37",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue37.example.invalid",
+    "person": "Kim MusterNUE37",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue37.example.invalid/standort",
+    "person_source": "https://nue37.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue37.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE38",
+    "address": "Musterweg 38",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue38.example.invalid",
+    "person": "Sam MusterNUE38",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue38.example.invalid/standort",
+    "person_source": "https://nue38.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://nue38.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE39",
+    "address": "Musterweg 39",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue39.example.invalid",
+    "person": "Robin MusterNUE39",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue39.example.invalid/standort",
+    "person_source": "https://nue39.example.invalid/team",
+    "size": "381",
+    "basis": "Location (synthetic)",
+    "source": "https://nue39.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue39.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE40",
+    "address": "Musterweg 40",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue40.example.invalid",
+    "person": "Luca MusterNUE40",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue40.example.invalid/standort",
+    "person_source": "https://nue40.example.invalid/team",
+    "size": "58",
+    "basis": "Location (synthetic)",
+    "source": "https://nue40.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue40.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE41",
+    "address": "Musterweg 41",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue41.example.invalid",
+    "person": "Mika MusterNUE41",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue41.example.invalid/standort",
+    "person_source": "https://nue41.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue41.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE42",
+    "address": "Musterweg 42",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue42.example.invalid",
+    "person": "Noa MusterNUE42",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue42.example.invalid/standort",
+    "person_source": "https://nue42.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://nue42.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE43",
+    "address": "Musterweg 43",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue43.example.invalid",
+    "person": "Alex MusterNUE43",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue43.example.invalid/standort",
+    "person_source": "https://nue43.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue43.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE44",
+    "address": "Musterweg 44",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue44.example.invalid",
+    "person": "Kim MusterNUE44",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue44.example.invalid/standort",
+    "person_source": "https://nue44.example.invalid/team",
+    "size": "206",
+    "basis": "Location (synthetic)",
+    "source": "https://nue44.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue44.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE45",
+    "address": "Musterweg 45",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue45.example.invalid",
+    "person": "Sam MusterNUE45",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue45.example.invalid/standort",
+    "person_source": "https://nue45.example.invalid/team",
+    "size": "243",
+    "basis": "Location (synthetic)",
+    "source": "https://nue45.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue45.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE46",
+    "address": "Musterweg 46",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue46.example.invalid",
+    "person": "Robin MusterNUE46",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue46.example.invalid/standort",
+    "person_source": "https://nue46.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://nue46.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE47",
+    "address": "Musterweg 47",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue47.example.invalid",
+    "person": "Luca MusterNUE47",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue47.example.invalid/standort",
+    "person_source": "https://nue47.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue47.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE48",
+    "address": "Musterweg 48",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue48.example.invalid",
+    "person": "Mika MusterNUE48",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue48.example.invalid/standort",
+    "person_source": "https://nue48.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue48.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE49",
+    "address": "Musterweg 49",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue49.example.invalid",
+    "person": "Noa MusterNUE49",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue49.example.invalid/standort",
+    "person_source": "https://nue49.example.invalid/team",
+    "size": "391",
+    "basis": "Location (synthetic)",
+    "source": "https://nue49.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue49.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE50",
+    "address": "Musterweg 50",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue50.example.invalid",
+    "person": "Alex MusterNUE50",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue50.example.invalid/standort",
+    "person_source": "https://nue50.example.invalid/team",
+    "size": "68",
+    "basis": "Location (synthetic)",
+    "source": "https://nue50.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://nue50.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE51",
+    "address": "Musterweg 51",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue51.example.invalid",
+    "person": "Kim MusterNUE51",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue51.example.invalid/standort",
+    "person_source": "https://nue51.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue51.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE52",
+    "address": "Musterweg 52",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue52.example.invalid",
+    "person": "Sam MusterNUE52",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue52.example.invalid/standort",
+    "person_source": "https://nue52.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue52.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE53",
+    "address": "Musterweg 53",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue53.example.invalid",
+    "person": "Robin MusterNUE53",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue53.example.invalid/standort",
+    "person_source": "https://nue53.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue53.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE54",
+    "address": "Musterweg 54",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue54.example.invalid",
+    "person": "Luca MusterNUE54",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue54.example.invalid/standort",
+    "person_source": "https://nue54.example.invalid/team",
+    "size": "216",
+    "basis": "Location (synthetic)",
+    "source": "https://nue54.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness und Kantine",
+        "https://nue54.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE55",
+    "address": "Musterweg 55",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue55.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue55.example.invalid/standort",
+    "person_source": "",
+    "size": "253",
+    "basis": "Location (synthetic)",
+    "source": "https://nue55.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue55.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE56",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue56.example.invalid",
+    "person": "Noa MusterNUE56",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue56.example.invalid/standort",
+    "person_source": "https://nue56.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue56.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE57",
+    "address": "Musterweg 57",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue57.example.invalid",
+    "person": "Alex MusterNUE57",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue57.example.invalid/standort",
+    "person_source": "https://nue57.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue57.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE58",
+    "address": "Musterweg 58",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue58.example.invalid",
+    "person": "Kim MusterNUE58",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue58.example.invalid/standort",
+    "person_source": "https://nue58.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d) und Kantine",
+        "https://nue58.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE59",
+    "address": "Musterweg 59",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue59.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue59.example.invalid/standort",
+    "person_source": "",
+    "size": "401",
+    "basis": "Location (synthetic)",
+    "source": "https://nue59.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue59.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE60",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue60.example.invalid",
+    "person": "Robin MusterNUE60",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue60.example.invalid/standort",
+    "person_source": "https://nue60.example.invalid/team",
+    "size": "78",
+    "basis": "Location (synthetic)",
+    "source": "https://nue60.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue60.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE61",
+    "address": "Musterweg 61",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue61.example.invalid",
+    "person": "Luca MusterNUE61",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue61.example.invalid/standort",
+    "person_source": "https://nue61.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue61.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE62",
+    "address": "Musterweg 62",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue62.example.invalid",
+    "person": "Mika MusterNUE62",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue62.example.invalid/standort",
+    "person_source": "https://nue62.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness und Kantine",
+        "https://nue62.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE63",
+    "address": "Musterweg 63",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue63.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue63.example.invalid/standort",
+    "person_source": "",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue63.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE64",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue64.example.invalid",
+    "person": "Alex MusterNUE64",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue64.example.invalid/standort",
+    "person_source": "https://nue64.example.invalid/team",
+    "size": "226",
+    "basis": "Location (synthetic)",
+    "source": "https://nue64.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue64.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE65",
+    "address": "Musterweg 65",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue65.example.invalid",
+    "person": "Kim MusterNUE65",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue65.example.invalid/standort",
+    "person_source": "https://nue65.example.invalid/team",
+    "size": "263",
+    "basis": "Location (synthetic)",
+    "source": "https://nue65.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue65.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE66",
+    "address": "Musterweg 66",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue66.example.invalid",
+    "person": "Sam MusterNUE66",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue66.example.invalid/standort",
+    "person_source": "https://nue66.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d) und Kantine",
+        "https://nue66.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE67",
+    "address": "Musterweg 67",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue67.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue67.example.invalid/standort",
+    "person_source": "",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue67.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE68",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue68.example.invalid",
+    "person": "Luca MusterNUE68",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue68.example.invalid/standort",
+    "person_source": "https://nue68.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue68.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE69",
+    "address": "Musterweg 69",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue69.example.invalid",
+    "person": "Mika MusterNUE69",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue69.example.invalid/standort",
+    "person_source": "https://nue69.example.invalid/team",
+    "size": "411",
+    "basis": "Location (synthetic)",
+    "source": "https://nue69.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue69.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE70",
+    "address": "Musterweg 70",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue70.example.invalid",
+    "person": "Noa MusterNUE70",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue70.example.invalid/standort",
+    "person_source": "https://nue70.example.invalid/team",
+    "size": "88",
+    "basis": "Location (synthetic)",
+    "source": "https://nue70.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness und Kantine",
+        "https://nue70.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE71",
+    "address": "Musterweg 71",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue71.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue71.example.invalid/standort",
+    "person_source": "",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue71.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE72",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue72.example.invalid",
+    "person": "Kim MusterNUE72",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue72.example.invalid/standort",
+    "person_source": "https://nue72.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue72.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE73",
+    "address": "Musterweg 73",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue73.example.invalid",
+    "person": "Sam MusterNUE73",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue73.example.invalid/standort",
+    "person_source": "https://nue73.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue73.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE74",
+    "address": "Musterweg 74",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue74.example.invalid",
+    "person": "Robin MusterNUE74",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue74.example.invalid/standort",
+    "person_source": "https://nue74.example.invalid/team",
+    "size": "236",
+    "basis": "Location (synthetic)",
+    "source": "https://nue74.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d) und Kantine",
+        "https://nue74.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE75",
+    "address": "Musterweg 75",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue75.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue75.example.invalid/standort",
+    "person_source": "",
+    "size": "273",
+    "basis": "Location (synthetic)",
+    "source": "https://nue75.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue75.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE76",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue76.example.invalid",
+    "person": "Mika MusterNUE76",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue76.example.invalid/standort",
+    "person_source": "https://nue76.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue76.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE77",
+    "address": "Musterweg 77",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue77.example.invalid",
+    "person": "Noa MusterNUE77",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue77.example.invalid/standort",
+    "person_source": "https://nue77.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue77.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE78",
+    "address": "Musterweg 78",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue78.example.invalid",
+    "person": "Alex MusterNUE78",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue78.example.invalid/standort",
+    "person_source": "https://nue78.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness und Kantine",
+        "https://nue78.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE79",
+    "address": "Musterweg 79",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue79.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue79.example.invalid/standort",
+    "person_source": "",
+    "size": "61",
+    "basis": "Location (synthetic)",
+    "source": "https://nue79.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue79.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE80",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue80.example.invalid",
+    "person": "Sam MusterNUE80",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue80.example.invalid/standort",
+    "person_source": "https://nue80.example.invalid/team",
+    "size": "98",
+    "basis": "Location (synthetic)",
+    "source": "https://nue80.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue80.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE81",
+    "address": "Musterweg 81",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue81.example.invalid",
+    "person": "Robin MusterNUE81",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue81.example.invalid/standort",
+    "person_source": "https://nue81.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue81.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE82",
+    "address": "Musterweg 82",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue82.example.invalid",
+    "person": "Luca MusterNUE82",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue82.example.invalid/standort",
+    "person_source": "https://nue82.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d) und Kantine",
+        "https://nue82.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE83",
+    "address": "Musterweg 83",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue83.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue83.example.invalid/standort",
+    "person_source": "",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue83.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE84",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue84.example.invalid",
+    "person": "Noa MusterNUE84",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue84.example.invalid/standort",
+    "person_source": "https://nue84.example.invalid/team",
+    "size": "246",
+    "basis": "Location (synthetic)",
+    "source": "https://nue84.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue84.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE85",
+    "address": "Musterweg 85",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue85.example.invalid",
+    "person": "Alex MusterNUE85",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue85.example.invalid/standort",
+    "person_source": "https://nue85.example.invalid/team",
+    "size": "283",
+    "basis": "Location (synthetic)",
+    "source": "https://nue85.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue85.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE86",
+    "address": "Musterweg 86",
+    "city": "Nürnberg",
+    "industry": "Beratung",
+    "website": "https://nue86.example.invalid",
+    "person": "Kim MusterNUE86",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue86.example.invalid/standort",
+    "person_source": "https://nue86.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness und Kantine",
+        "https://nue86.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE87",
+    "address": "Musterweg 87",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue87.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue87.example.invalid/standort",
+    "person_source": "",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue87.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE88",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue88.example.invalid",
+    "person": "Robin MusterNUE88",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue88.example.invalid/standort",
+    "person_source": "https://nue88.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue88.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Lichtbogen Demo NUE89",
+    "address": "Musterweg 89",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue89.example.invalid",
+    "person": "Luca MusterNUE89",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue89.example.invalid/standort",
+    "person_source": "https://nue89.example.invalid/team",
+    "size": "71",
+    "basis": "Location (synthetic)",
+    "source": "https://nue89.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://nue89.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Wellenwerk Demo NUE90",
+    "address": "Musterweg 90",
+    "city": "Nürnberg",
+    "industry": "Pharma",
+    "website": "https://nue90.example.invalid",
+    "person": "Mika MusterNUE90",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue90.example.invalid/standort",
+    "person_source": "https://nue90.example.invalid/team",
+    "size": "108",
+    "basis": "Location (synthetic)",
+    "source": "https://nue90.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d) und Kantine",
+        "https://nue90.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Papiermond Demo NUE91",
+    "address": "Musterweg 91",
+    "city": "Nürnberg",
+    "industry": "MedTech",
+    "website": "https://nue91.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue91.example.invalid/standort",
+    "person_source": "",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://nue91.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Kieselgrad Demo NUE92",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "IT",
+    "website": "https://nue92.example.invalid",
+    "person": "Alex MusterNUE92",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue92.example.invalid/standort",
+    "person_source": "https://nue92.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://nue92.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Farbpunkt Demo NUE93",
+    "address": "Musterweg 93",
+    "city": "Nürnberg",
+    "industry": "Handel",
+    "website": "https://nue93.example.invalid",
+    "person": "Kim MusterNUE93",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue93.example.invalid/standort",
+    "person_source": "https://nue93.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://nue93.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Morgenrot Demo NUE94",
+    "address": "Musterweg 94",
+    "city": "Nürnberg",
+    "industry": "Industrie",
+    "website": "https://nue94.example.invalid",
+    "person": "Sam MusterNUE94",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue94.example.invalid/standort",
+    "person_source": "https://nue94.example.invalid/team",
+    "size": "256",
+    "basis": "Location (synthetic)",
+    "source": "https://nue94.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness und Kantine",
+        "https://nue94.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Waldpixel Demo NUE95",
+    "address": "Musterweg 95",
+    "city": "Nürnberg",
+    "industry": "Finanzen",
+    "website": "https://nue95.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://nue95.example.invalid/standort",
+    "person_source": "",
+    "size": "293",
+    "basis": "Location (synthetic)",
+    "source": "https://nue95.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://nue95.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Nürnberg",
+    "name": "Taktlinie Demo NUE96",
+    "address": "",
+    "city": "Nürnberg",
+    "industry": "Medien",
+    "website": "https://nue96.example.invalid",
+    "person": "Luca MusterNUE96",
+    "role": "Geschäftsleitung",
+    "location_source": "https://nue96.example.invalid/standort",
+    "person_source": "https://nue96.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://nue96.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Lichtbogen Demo HAM01",
+    "address": "Musterweg 1",
+    "city": "Hamburg",
+    "industry": "IT",
+    "website": "https://ham01.example.invalid",
+    "person": "Alex MusterHAM1",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham01.example.invalid/standort",
+    "person_source": "https://ham01.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://ham01.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Wellenwerk Demo HAM02",
+    "address": "Musterweg 2",
+    "city": "Hamburg",
+    "industry": "Beratung",
+    "website": "https://ham02.example.invalid",
+    "person": "Kim MusterHAM2",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham02.example.invalid/standort",
+    "person_source": "https://ham02.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://ham02.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Papiermond Demo HAM03",
+    "address": "Musterweg 3",
+    "city": "Hamburg",
+    "industry": "Industrie",
+    "website": "https://ham03.example.invalid",
+    "person": "Sam MusterHAM3",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham03.example.invalid/standort",
+    "person_source": "https://ham03.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://ham03.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Kieselgrad Demo HAM04",
+    "address": "Musterweg 4",
+    "city": "Hamburg",
+    "industry": "Finanzen",
+    "website": "https://ham04.example.invalid",
+    "person": "Robin MusterHAM4",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham04.example.invalid/standort",
+    "person_source": "https://ham04.example.invalid/team",
+    "size": "166",
+    "basis": "Location (synthetic)",
+    "source": "https://ham04.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://ham04.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Farbpunkt Demo HAM05",
+    "address": "Musterweg 5",
+    "city": "Hamburg",
+    "industry": "Medien",
+    "website": "https://ham05.example.invalid",
+    "person": "Luca MusterHAM5",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham05.example.invalid/standort",
+    "person_source": "https://ham05.example.invalid/team",
+    "size": "203",
+    "basis": "Location (synthetic)",
+    "source": "https://ham05.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://ham05.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Morgenrot Demo HAM06",
+    "address": "Musterweg 6",
+    "city": "Hamburg",
+    "industry": "Pharma",
+    "website": "https://ham06.example.invalid",
+    "person": "Mika MusterHAM6",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham06.example.invalid/standort",
+    "person_source": "https://ham06.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://ham06.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Waldpixel Demo HAM07",
+    "address": "Musterweg 7",
+    "city": "Hamburg",
+    "industry": "MedTech",
+    "website": "https://ham07.example.invalid",
+    "person": "Noa MusterHAM7",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham07.example.invalid/standort",
+    "person_source": "https://ham07.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks",
+        "https://ham07.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Taktlinie Demo HAM08",
+    "address": "Musterweg 8",
+    "city": "Hamburg",
+    "industry": "IT",
+    "website": "https://ham08.example.invalid",
+    "person": "Alex MusterHAM8",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham08.example.invalid/standort",
+    "person_source": "https://ham08.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://ham08.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Lichtbogen Demo HAM09",
+    "address": "Musterweg 9",
+    "city": "Hamburg",
+    "industry": "Beratung",
+    "website": "https://ham09.example.invalid",
+    "person": "Kim MusterHAM9",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham09.example.invalid/standort",
+    "person_source": "https://ham09.example.invalid/team",
+    "size": "351",
+    "basis": "Location (synthetic)",
+    "source": "https://ham09.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://ham09.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Wellenwerk Demo HAM10",
+    "address": "Musterweg 10",
+    "city": "Hamburg",
+    "industry": "Industrie",
+    "website": "https://ham10.example.invalid",
+    "person": "Sam MusterHAM10",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham10.example.invalid/standort",
+    "person_source": "https://ham10.example.invalid/team",
+    "size": "388",
+    "basis": "Location (synthetic)",
+    "source": "https://ham10.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://ham10.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Papiermond Demo HAM11",
+    "address": "Musterweg 11",
+    "city": "Hamburg",
+    "industry": "Finanzen",
+    "website": "https://ham11.example.invalid",
+    "person": "Robin MusterHAM11",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham11.example.invalid/standort",
+    "person_source": "https://ham11.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen",
+        "https://ham11.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Kieselgrad Demo HAM12",
+    "address": "Musterweg 12",
+    "city": "Hamburg",
+    "industry": "Medien",
+    "website": "https://ham12.example.invalid",
+    "person": "Luca MusterHAM12",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham12.example.invalid/standort",
+    "person_source": "https://ham12.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://ham12.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Farbpunkt Demo HAM13",
+    "address": "Musterweg 13",
+    "city": "Hamburg",
+    "industry": "Pharma",
+    "website": "https://ham13.example.invalid",
+    "person": "Mika MusterHAM13",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham13.example.invalid/standort",
+    "person_source": "https://ham13.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://ham13.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Morgenrot Demo HAM14",
+    "address": "Musterweg 14",
+    "city": "Hamburg",
+    "industry": "MedTech",
+    "website": "https://ham14.example.invalid",
+    "person": "Noa MusterHAM14",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham14.example.invalid/standort",
+    "person_source": "https://ham14.example.invalid/team",
+    "size": "176",
+    "basis": "Location (synthetic)",
+    "source": "https://ham14.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://ham14.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Waldpixel Demo HAM15",
+    "address": "Musterweg 15",
+    "city": "Hamburg",
+    "industry": "IT",
+    "website": "https://ham15.example.invalid",
+    "person": "Alex MusterHAM15",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham15.example.invalid/standort",
+    "person_source": "https://ham15.example.invalid/team",
+    "size": "213",
+    "basis": "Location (synthetic)",
+    "source": "https://ham15.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks und Kantine",
+        "https://ham15.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Taktlinie Demo HAM16",
+    "address": "Musterweg 16",
+    "city": "Hamburg",
+    "industry": "Beratung",
+    "website": "https://ham16.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://ham16.example.invalid/standort",
+    "person_source": "",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://ham16.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Lichtbogen Demo HAM17",
+    "address": "",
+    "city": "Hamburg",
+    "industry": "Industrie",
+    "website": "https://ham17.example.invalid",
+    "person": "Sam MusterHAM17",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham17.example.invalid/standort",
+    "person_source": "https://ham17.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · JobRad und Essenszuschuss",
+        "https://ham17.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Wellenwerk Demo HAM18",
+    "address": "Musterweg 18",
+    "city": "Hamburg",
+    "industry": "Handel",
+    "website": "https://ham18.example.invalid",
+    "person": "Robin MusterHAM18",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham18.example.invalid/standort",
+    "person_source": "https://ham18.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Office Manager (m/w/d)",
+        "https://ham18.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Papiermond Demo HAM19",
+    "address": "Musterweg 19",
+    "city": "Hamburg",
+    "industry": "Medien",
+    "website": "https://ham19.example.invalid",
+    "person": "Luca MusterHAM19",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham19.example.invalid/standort",
+    "person_source": "https://ham19.example.invalid/team",
+    "size": "361",
+    "basis": "Location (synthetic)",
+    "source": "https://ham19.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Neue Büros bezogen und Kantine",
+        "https://ham19.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Kieselgrad Demo HAM20",
+    "address": "Musterweg 20",
+    "city": "Hamburg",
+    "industry": "Pharma",
+    "website": "https://ham20.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://ham20.example.invalid/standort",
+    "person_source": "",
+    "size": "398",
+    "basis": "Location (synthetic)",
+    "source": "https://ham20.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Jobticket",
+        "https://ham20.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Farbpunkt Demo HAM21",
+    "address": "",
+    "city": "Hamburg",
+    "industry": "MedTech",
+    "website": "https://ham21.example.invalid",
+    "person": "Noa MusterHAM21",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham21.example.invalid/standort",
+    "person_source": "https://ham21.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Umzug geplant",
+        "https://ham21.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Morgenrot Demo HAM22",
+    "address": "Musterweg 22",
+    "city": "Hamburg",
+    "industry": "Handel",
+    "website": "https://ham22.example.invalid",
+    "person": "Alex MusterHAM22",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham22.example.invalid/standort",
+    "person_source": "https://ham22.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Firmenfitness",
+        "https://ham22.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Waldpixel Demo HAM23",
+    "address": "Musterweg 23",
+    "city": "Hamburg",
+    "industry": "Beratung",
+    "website": "https://ham23.example.invalid",
+    "person": "Kim MusterHAM23",
+    "role": "Geschäftsleitung",
+    "location_source": "https://ham23.example.invalid/standort",
+    "person_source": "https://ham23.example.invalid/team",
+    "size": "",
+    "basis": "Unknown",
+    "source": "",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Restaurant-Schecks und Kantine",
+        "https://ham23.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  },
+  {
+    "market": "Hamburg",
+    "name": "Taktlinie Demo HAM24",
+    "address": "Musterweg 24",
+    "city": "Hamburg",
+    "industry": "Industrie",
+    "website": "https://ham24.example.invalid",
+    "person": "",
+    "role": "",
+    "location_source": "https://ham24.example.invalid/standort",
+    "person_source": "",
+    "size": "186",
+    "basis": "Location (synthetic)",
+    "source": "https://ham24.example.invalid/standort",
+    "evidence": [
+      [
+        "Fiktives Beispiel · Teamtage",
+        "https://ham24.example.invalid/demo"
+      ]
+    ],
+    "former_name": "",
+    "manual_hold": "",
+    "question": ""
+  }
+]

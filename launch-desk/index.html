@@ -1,0 +1,110 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Lunch Lab • Launch desk</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:3vw;background:#f8f6ee;color:#153f34;font:16px/1.5 system-ui}nav,section,header{display:flex;gap:12px;flex-wrap:wrap;align-items:center}header{justify-content:space-between}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.05em;margin:28px 0 10px}article{padding:24px;border-radius:20px;background:white;margin:20px 0}button,input,select,a{font:inherit;border:1px solid #d5dad5;padding:10px 14px;border-radius:12px;background:white;color:inherit}button,a{cursor:pointer;text-decoration:none}button{background:#123d32;color:white}button:hover,a:hover{background:#e2ed98;color:#173c31}button:disabled{opacity:.42}small,strong{letter-spacing:.08em;font-size:12px;text-transform:uppercase}summary{cursor:pointer;padding:12px 0;border-top:1px solid #ddd}summary b{display:inline-block;width:55px;color:#ac4024}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 system-ui}#log{background:#f7f5eb;padding:15px;border-radius:10px}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}img{width:100%;border-radius:14px}a{display:inline-block;margin:4px}p{max-width:800px}select,input{max-width:100%}
+#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:10px}#stats div{padding:14px;background:#eff3ea;border-radius:12px}#stats b{font-size:27px;display:block}#stats div:first-child{background:#e2ed98}#leads{max-height:490px;overflow:auto}#leads a{font-size:14px;overflow-wrap:anywhere}#leads details[open]{background:#faf9f2;padding:10px}#source,#matches{font-size:14px}#filters{margin:18px 0}article[hidden]{display:none}
+</style>
+<header><strong>Bella&Bona  /  Candidate sandbox</strong><small>Dev Savaliya  •  No outbound connections to leads</small></header>
+<h1>Launch desk <small>03</small></h1>
+<nav><input id=city value=Nürnberg list=markets><datalist id=markets><option>Nürnberg<option>Hamburg<option>Leipzig</datalist><select id=persona><option>Office<option>Finance<option>HR<option>Facility<option>Procurement<option>CEO</select><label><input id=live type=checkbox> Include live discovery</label><button onclick="run()">Run market</button></nav>
+<p>Nürnberg and Hamburg start with saved data. Other German cities search Wikidata. Check the box to extend a saved market.</p>
+<article><strong>01 / Research</strong><h2 id=total aria-live=polite></h2><p id=source></p><div id=stats></div>
+<section id=filters><select id=group onchange="renderMarket()"><option>All<option>Top 10<option>Shortlist<option>Local references<option>Historic or city-wide<option>Shortlist missing size<option>Canteen risk<option>Industry matches<option>Review<option>Outside scope</select><input id=find placeholder="Search name, sector, signal" oninput="renderMarket()"><button id=save onclick="download(subset(),'research-'+data.rows[0].market)">Save filtered CSV</button><span id=matches></span></section>
+<details><summary>How to read this ranking</summary>Ranked by review stage, then evidence score. Named executive and address +10 each, target sector +10 (inferred +5), site size ≥50 +20 (historical +10, city-wide +8), benefits +15, meal subsidy +10, office hiring +10, move +20 or planned move +5, food service risk −30. Signals are text matches. Verify dates and site scope. Only reviewed-source candidates with name, address, sector and no flagged canteen risk enter the draft pool. No interest is assumed.</details>
+<p id=quality></p>
+<details><summary>Test new evidence · temporary reranking</summary>
+<p>Choose a saved profile and add a short public fact in German. Include the source URL. The rule engine flags benefits, food service, hiring or office moves. Review the context before relying on a keyword hit. This experiment reruns the saved market only. Nothing is sent to the company.</p>
+<form id=experiment><select id=which aria-label="Profile"></select> <input type=url id=proof placeholder="https://…" required pattern="https://.+" aria-label="Public source"> <input required id=snippet maxlength=380 placeholder="Brief note from source" aria-label="Evidence text"> <button>Recalculate</button></form>
+<p id=feedback role=status></p>Use Save filtered CSV to keep the result. Run market resets the experiment.</details>
+<div id=leads></div><p id=gate></p></article>
+<article id=studio hidden><strong>02 / Draft studio</strong><h2>Review a sequence</h2><select id=company onchange="show()"></select> <button onclick="download(data.drafts,'drafts')">Export drafts</button><div id=letters></div>
+<label><input type=checkbox id=approve onchange="el('start').disabled=!this.checked"> I reviewed this batch for rehearsal only</label>
+<h2>Practice call</h2><p>Both sides are fictional. Speak English or type. Browser dictation may use a cloud service. Use test phrases only.</p>
+<button id=start disabled onclick="startCall()">Start simulation</button> <a href="synthetic-rehearsal.mp3">Synthetic example</a>
+<pre id=log></pre><form onsubmit="turn();return false"><input id=phrase placeholder="We have a canteen" maxlength=230><button id=say disabled>Respond</button> <button id=mic type=button disabled onclick="listen()">Use mic</button></form>
+<h3>Simulation CRM</h3><pre id=records></pre><button onclick="download(crm,'rehearsals')">Save CRM</button></article>
+<article><strong>03 / Creative library</strong><h2>Ten angles, three formats</h2><p>Generate from briefs.csv with python creative.py and reload. These files are a separate batch from the market selector.</p><div id=cards></div></article>
+<article><strong>04 / Inbound</strong><h2>Lunch budget planner</h2><a href="inbound/LunchLab.html" target=_blank>Local test CRM</a><a href="https://lunchlab-dev.streamlit.app" target=_blank>Public calculator • test data only</a></article>
+<script>
+const el=id=>document.getElementById(id),put=(id,s)=>el(id).textContent=s
+let data,offer=false,active=false,historyList=[],crm=JSON.parse(localStorage.rehearsals||'[]')
+function download(rows,name){if(!rows?.length)return;const q=v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+[Object.keys(rows[0]),...rows.map(r=>Object.keys(rows[0]).map(k=>r[k]??""))].map(r=>r.map(q).join(',')).join('\r\n')]));a.download=name+'.csv';a.click()}
+function closeCall(){active=false;for(let i of ['say','mic','start'])el(i).disabled=true;el('approve').checked=false;window.speechSynthesis?.cancel()}
+let serial=0
+function subset(){
+ let kind=el('group').value,q=el('find').value.toLowerCase().trim()
+ return data.rows.filter(r=>(kind==='All' || (kind==='Local references'&&r.stage==='Shortlist'&&r.size_evidence==='Local reference') || (kind==='Historic or city-wide'&&r.stage==='Shortlist'&&['Historical','City-wide'].includes(r.size_evidence)) || (kind==='Shortlist missing size'&&r.stage==='Shortlist'&&r.size_evidence==='Unknown') || (kind==='Canteen risk'&&r.signals.includes('Food service')) || r.stage===kind || (kind==='Industry matches'&&r.industry!=='Check'&&r.stage!=='Outside scope') || (kind==='Top 10'&&data.drafts.some(x=>x.company===r.name))) && [r.name,r.city,r.industry,r.person,r.signals,r.check].join(' ').toLowerCase().includes(q))
+}
+function renderMarket(){
+ put('leads','');let list=subset()
+ put('matches',list.length+' shown');el('save').disabled=!list.length
+ for(let r of list){
+  let d=document.createElement('details'),s=document.createElement('summary'),b=document.createElement('b'),p=document.createElement('pre')
+  b.textContent=r.score;s.append(b,r.name+'  ·  '+r.industry+'  /  '+r.stage)
+  p.textContent=['Next check  •  '+r.check,'Score  •  '+(r.why||'No evidence points'),r.signals,
+  'Candidate  •  '+(r.person||'Unknown')+' '+r.role,
+  'Site  •  '+(r.address||'Street unknown')+' · '+r.city,
+  'Site staff  •  '+(r.size||'Unknown')+' · '+r.basis,
+  r.org_staff?'Organisation-wide staffing entries (undated, never scored)  •  '+r.org_staff:'',
+  'Canteen  •  '+r.canteen,r.entity_type,r.sector_detail,r.evidence].filter(Boolean).join('\n')
+  d.append(s,p)
+  let urls=new Set()
+  for(let [label,url] of [['Website',r.website],[r.origin==='Wikidata'?'Wikidata':'Location',r.location_source],['Person',r.person_source],['Size',r.source],...r.evidence.split(' | ').map(x=>x.split(' → '))]){
+   if(!url||!/^https?:\/\//i.test(url)||urls.has(url))continue
+   let a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';d.append(a);urls.add(url)
+  }
+  el('leads').append(d)
+ }
+ if(!list.length)put('leads','No matching rows. Choose All or clear the search.')
+}
+el('experiment').onsubmit=async e=>{
+ e.preventDefault()
+ let name=el('which').value,old=data.rows.find(r=>r.name===name)
+ if(!old)return
+ const patch={name,city:old.market,p:old.persona,source:el('proof').value,note:el('snippet').value}
+ el('city').value=old.market;el('persona').value=old.persona;el('live').checked=false
+ await run(patch)
+ const now=data.rows?.find(r=>r.name===name)
+ if(!now)return
+ el('which').value=name;el('find').value=name;renderMarket()
+ put('feedback',name+' • '+old.score+' → '+now.score+' points • '+now.stage+' • '+now.signals+' • Temporary only')
+}
+async function run(patch=null){
+ const id=++serial
+ closeCall();data={rows:[],drafts:[]};el('studio').hidden=true
+ for(let i of ['leads','letters','company','log','stats','source','matches','which','quality','feedback','gate'])put(i,'')
+ el('group').value='All';el('find').value='';el('save').disabled=true
+ const city=el('city').value.trim(),p=el('persona').value
+ put('total','Searching '+city+'…')
+ try{
+  let res=patch?await fetch('/evidence',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(patch)}):await fetch('/run?'+new URLSearchParams({city,p,live:el('live').checked?'1':'0'}))
+  let obj=await res.json();if(id!==serial)return
+  if(obj.error||!obj.rows.length)return put('total',obj.error||'No results. Try the German city name.')
+  data=obj
+ }catch(e){if(id===serial)put('total','Connection failed. Check py app.py and try again.');return}
+ put('source',data.note+'  /  '+p+'  /  No external messages')
+ put('total',data.rows[0].market+'  ·  '+data.rows.length+' research records')
+ const pool=data.rows.filter(r=>r.stage==='Shortlist')
+ const count=t=>pool.filter(r=>r.size_evidence===t).length
+ put('quality','Staffing evidence within the shortlist  •  '+count('Local reference')+' local references  /  '+count('Historical')+' historical  /  '+count('City-wide')+' city-wide  /  '+count('Unknown')+' unknown. All lunch needs remain unconfirmed.')
+ for(let r of data.rows.filter(r=>r.origin!=='Wikidata'))el('which').add(new Option(r.name,r.name))
+ el('experiment').hidden=!el('which').length
+ for(let [name,num] of [['Shortlist',data.rows.filter(r=>r.stage==='Shortlist').length],['Review',data.rows.filter(r=>r.stage==='Review').length],['Outside scope',data.rows.filter(r=>r.stage==='Outside scope').length],['Qualified',0]]){
+  let t=document.createElement('div');let b=document.createElement('b');b.textContent=num;t.append(b,name);el('stats').append(t)
+ }
+ renderMarket()
+ for(let n of new Set(data.drafts.map(x=>x.company)))el('company').add(new Option(n,n))
+ el('studio').hidden=!data.drafts.length
+ put('gate',data.drafts.length?data.drafts.length+' drafts for '+el('company').length+' shortlisted companies. Filters affect only the research CSV.':'Drafts paused. Check the source, decision-maker and local address before shortlisting. Run Nürnberg for the call rehearsal.')
+ if(data.drafts.length)show()
+}
+function show(){closeCall();put('log','');put('letters','');for(let r of data.drafts.filter(x=>x.company===el('company').value)){let d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent='Day '+r.day+' · '+r.channel+' / '+r.subject;p.textContent=r.draft;d.append(s,p);el('letters').append(d)}}
+function speak(s){put('log',el('log').textContent+'AI  ·  '+s+'\n');if(window.speechSynthesis){speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(s);u.lang='en-US';speechSynthesis.speak(u)}}
+function startCall(){if(!el('approve').checked)return;active=true;offer=false;historyList=[];put('log','');el('say').disabled=el('mic').disabled=false;speak(data.intro)}
+async function turn(){let s=el('phrase').value.trim();if(!active||!s)return;el('phrase').value='';put('log',el('log').textContent+'You  ·  '+s+'\n')
+let [k,msg,state]=await(await fetch('/turn',{method:'POST',body:JSON.stringify({s,offer})})).json();historyList.push(k);offer=['offer','cost'].includes(k)
+if(state){crm.unshift({at:new Date().toISOString(),scenario:el('company').value,status:state,next:k==='book'?'Mock Tuesday 11:00 • no invitation':'Do not contact',summary:historyList.join(' → '),qualified:false});localStorage.rehearsals=JSON.stringify(crm);render();closeCall()}speak(msg)}
+function listen(){let R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return alert('Type the response instead.');window.speechSynthesis?.cancel();let r=new R();r.lang='en-US';r.onresult=e=>{el('phrase').value=e.results[0][0].transcript;turn()};r.onerror=()=>alert('Dictation unavailable. Please type.');r.start()}
+function render(){put('records',crm.map(r=>[r.scenario,r.status,r.summary,r.next].join(' • ')).join('\n')||'No practice calls yet.')}
+'Admin Subsidy Choice Hybrid Reuse Canteen Onboarding Budget Price Pilot'.split(' ').forEach((a,i)=>{let path='creatives/'+String(i+1).padStart(2,'0')+'-'+a;el('cards').insertAdjacentHTML('beforeend','<div><img src="'+path+'.png">'+['png','pdf','mp4'].map(x=>'<a href="'+path+'.'+x+'">'+x+'</a>').join('')+'</div>')})
+render();run()
+</script>
